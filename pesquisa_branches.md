@@ -1,44 +1,20 @@
-# Pesquisa: Branches (Ramificações)
+Gabriel Batalha 
+Pesquisa sobre Branches
+1. O que é uma Branch?
+Uma Branch é uma ramificação do projeto, ou seja, uma cópia separada onde podemos fazer mudanças no código sem mexer diretamente na parte principal. Ela é muito usada no Git e ajuda os programadores a trabalharem com mais organização.
 
-Uma Branch, também chamada de ramificação, é uma versão independente do código dentro de um repositório Git.
-Ela permite que os desenvolvedores trabalhem em alterações sem modificar diretamente a versão principal do projeto.
-A branch principal geralmente é chamada de `main` ou `master`.
-Cada branch pode receber alterações próprias, que depois podem ser integradas ao projeto principal.
-Esse processo ajuda a organizar o desenvolvimento e evita mudanças desnecessárias no código que já está funcionando.
+2. Para que ela serve?
+A Branch serve para fazer alterações no projeto com mais segurança. Com ela, podemos criar novas funções, corrigir erros e fazer testes sem atrapalhar o que já está funcionando. Depois que tudo estiver pronto, podemos juntar as mudanças com o código principal.
 
-## Para que serve uma Branch?
+3. Aplicações práticas
+Exemplo 1  Erro no login
 
-As branches servem para separar tarefas e permitir que várias pessoas trabalhem no mesmo projeto ao mesmo tempo.
-Elas são utilizadas para desenvolver novas funções, corrigir erros e testar mudanças com mais segurança.
-Assim, se uma alteração apresentar algum problema, a versão principal do sistema continua preservada.
-Quando o trabalho está pronto e foi revisado, as alterações podem ser integradas à branch principal por meio de um merge.
-No dia a dia, isso facilita a colaboração entre os integrantes da equipe e deixa o histórico do projeto mais organizado.
+Imagine que um site está com problema na hora de fazer login. O programador pode criar uma Branch para tentar resolver esse erro sem mexer no sistema que os usuarios estão usando. Depois de corrigir e testar, ele coloca a solução no projeto principal.
 
-## Aplicações práticas
+Exemplo 2  Criar uma nova função
 
-**1. Correção de um erro no sistema de login**
+Imagine que uma loja virtual quer adicionar o pagamento por Pix. O programador pode criar uma Branch para desenvolver essa função e testar se está tudo certo. Assim, ele não atrapalha as outras partes do site.
 
-Imagine que o sistema de login já está sendo utilizado e apresenta um erro.
-O desenvolvedor pode criar uma branch específica para investigar e corrigir esse problema.
-Ele realiza os testes nessa ramificação sem alterar a versão que está em uso pelos usuários.
-Depois que a correção é revisada e aprovada, ela é integrada à branch principal.
+Exemplo 3 Melhorar o visual de um site
 
-**2. Desenvolvimento de uma nova funcionalidade**
-
-Imagine que uma loja virtual precisa receber uma opção de pagamento por Pix.
-A equipe pode criar uma branch chamada `funcionalidade-pix` para desenvolver essa novidade.
-Enquanto a implementação é feita, outras partes do sistema continuam sendo desenvolvidas normalmente.
-Quando a funcionalidade estiver pronta e testada, a equipe pode integrá-la ao projeto principal.
-
-**3. Testes e melhorias no código**
-
-Imagine que a equipe deseja mudar o visual de uma página ou reorganizar uma parte do código.
-Uma branch pode ser criada para realizar essas alterações e testar se tudo continua funcionando.
-Se os testes mostrarem algum problema, a equipe pode ajustar o trabalho sem comprometer a versão principal.
-Quando as melhorias estiverem corretas, elas podem ser integradas ao projeto.
-
-## Conclusão
-
-As branches são importantes porque permitem desenvolver, corrigir e testar partes de um projeto de forma separada.
-Com elas, o trabalho fica mais organizado, seguro e colaborativo.
-Por isso, utilizar branches é uma prática fundamental em projetos que usam Git.
+Se uma equipe quiser mudar as cores, os botões ou o formato das páginas de um site, pode criar uma Branch só para isso. Assim, eles conseguem fazer as mudanças e testar antes de colocar no site oficial.
